@@ -1,7 +1,7 @@
 # Strategic Dashboard — API Reference & Run Guide
 
 Spring Boot REST API backend for the Strategic Initiatives Analytics Dashboard.
-Uses an **H2 in-memory database** seeded automatically from `schema.sql` and `data.sql` on every startup.
+Uses an **MySql database** seeded automatically from `schema.sql` and `data.sql` on every startup.
 
 ---
 
